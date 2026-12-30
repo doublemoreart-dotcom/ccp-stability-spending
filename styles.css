@@ -581,6 +581,8 @@ body.modal-open { overflow: hidden; }
 .footer-meta p { margin: 0; line-height: 1.7; }
 .footer-meta p strong { color: #d37b72; }
 .footer-meta small { display: block; margin-top: 15px; color: #777168; }
+.footer-meta .made-by{display:flex;flex-wrap:wrap;align-items:center;gap:0 .3em;margin-top:8px}
+.footer-meta .made-by a{display:inline-flex;min-height:44px;align-items:center;color:white;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .footer-top { display: inline-flex; min-height: 44px; align-items: center; gap: 10px; color: white; white-space: nowrap; }
 .footer-top img { width: 18px; height: 18px; transform: rotate(-90deg); transition: transform .2s ease; }
 .footer-top:hover img { transform: rotate(-90deg) translateX(3px); }
